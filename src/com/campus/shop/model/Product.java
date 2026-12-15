@@ -1,23 +1,24 @@
 package com.campus.shop.model;
 
+// Task 1: model package
 public class Product {
-    // fields
+    // Task 1: fields
     String code;
     String name;
     double price;
     int stock;
     String category;
 
-    // shared counter and product id
+    // Task 1: shared counter and product id
     static int totalProducts = 0;
     int id;
 
-    // constants
+    // Task 2: public constant VAT
     public static final double VAT = 0.07;
     static final int LOW_STOCK = 5;
     static final int MAX_STOCK = 500;
 
-    // constructors
+    // Task 2: public constructors
     public Product(String code, String name, double price, int stock, String category) {
         this.code = code;
         this.name = name;
@@ -32,7 +33,7 @@ public class Product {
         this(code, name, price, 0, "General");
     }
 
-    // instance methods
+    // Task 2: public printInfo
     public void printInfo() {
         System.out.println(code + " " + name + " - " + price + " THB (stock: " + stock + ")");
     }
@@ -55,7 +56,7 @@ public class Product {
         if (stock > MAX_STOCK) stock = MAX_STOCK;
     }
 
-    // static methods
+    // Task 2: public static methods
     public static int getTotalProducts() {
         return totalProducts;
     }

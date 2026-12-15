@@ -1,20 +1,20 @@
 package com.campus.shop.model;
 
-// Our own simple date class. Java also has a class called Date (java.util.Date).
+// Task 1: model package - our own simple date class
 public class Date {
-    // fields
+    // Task 1: fields
     int day;
     int month;
     int year;
 
-    // constructor
+    // Task 2: public constructor
     public Date(int day, int month, int year) {
         this.day = day;
         this.month = month;
         this.year = year;
     }
 
-    // format date as day/month/year
+    // Task 2: format date as day/month/year
     public String toString() {
         return day + "/" + month + "/" + year;
     }

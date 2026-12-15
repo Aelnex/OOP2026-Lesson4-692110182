@@ -1,19 +1,20 @@
 package com.campus.shop.model;
 
+// Task 1: model package
 public class Shop {
-    // fields
+    // Task 1: fields
     String name;
     Product[] items;
     int count;
 
-    // constructor
+    // Task 2: public constructor
     public Shop(String name) {
         this.name = name;
         this.items = new Product[5];
         this.count = 0;
     }
 
-    // add product to shop
+    // Task 2: public addProduct
     public boolean addProduct(Product p) {
         if (count >= items.length) {
             return false;
@@ -23,7 +24,7 @@ public class Shop {
         return true;
     }
 
-    // calculate total stock value
+    // Task 1: calculate total stock value
     double totalStockValue() {
         double sum = 0;
         for (int i = 0; i < count; i++) {
@@ -32,7 +33,7 @@ public class Shop {
         return sum;
     }
 
-    // find product by code
+    // Task 1: find product by code
     Product findByCode(String code) {
         for (int i = 0; i < count; i++) {
             if (items[i].code.equals(code)) {
@@ -42,14 +43,14 @@ public class Shop {
         return null;
     }
 
-    // print all products
+    // Task 1: print all products
     void printAll() {
         for (int i = 0; i < count; i++) {
             items[i].printInfo();
         }
     }
 
-    // print shop summary
+    // Task 2: public printSummary
     public void printSummary() {
         System.out.println("Shop: " + name + " (" + count + " products)");
         System.out.println("Total stock value: " + totalStockValue() + " THB");

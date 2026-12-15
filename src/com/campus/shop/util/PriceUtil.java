@@ -1,24 +1,25 @@
 package com.campus.shop.util;
 
+// Task 3: import Product for Product.VAT
 import com.campus.shop.model.Product;
 
-// A utility class: only static methods, and nobody can create an object.
+// Task 3: util package - utility class with only static methods
 public class PriceUtil {
-    // prevent creating an object
+    // Task 3: private constructor
     private PriceUtil() { }
 
-    // price with VAT
+    // Task 3: public static withVat
     public static double withVat(double price) {
         return price * (1 + Product.VAT);
     }
 
-    // apply discount percent (0 to 100)
+    // Task 3: public static applyDiscount
     public static double applyDiscount(double price, int percent) {
         if (percent < 0 || percent > 100) return price;
         return price * (100 - percent) / 100;
     }
 
-    // format amount as Baht
+    // Task 3: public static toBaht
     public static String toBaht(double amount) {
         return String.format("%.2f THB", amount);
     }
